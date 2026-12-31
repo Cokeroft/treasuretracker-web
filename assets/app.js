@@ -19,6 +19,8 @@ const ALL_SETS = [
   { code: 'OP14',  name: 'The Azure Seas Seven',        group: 'booster', available: true  },
   { code: 'OP15',  name: "Adventure on Kami's Island",  group: 'booster', available: true  },
   { code: 'OP16',  name: 'The Time of Battle',          group: 'booster', available: true  },
+  { code: 'OP17',  name: "The World's Strongest Warriors", group: 'booster', available: true  },
+  { code: 'OP18',  name: 'The Dominance of God', group: 'booster', available: true  },
   { code: 'PRB01', name: 'Premium Booster The Best',    group: 'booster', available: true  },
   { code: 'PRB02', name: 'Premium Booster The Best Vol.2', group: 'booster', available: true  },
   // ── Starter Decks ──
@@ -52,11 +54,22 @@ const ALL_SETS = [
   { code: 'ST28',  name: 'Green/Yellow Yamato',             group: 'starter', available: true  },
   { code: 'ST29',  name: 'Egghead',                         group: 'starter', available: true  },
   { code: 'ST30',  name: 'EX Luffy & Ace',                   group: 'starter', available: true  },
+  { code: 'ST31',  name: 'Red Monkey D. Luffy', group: 'starter', available: true  },
+  { code: 'ST32',  name: 'Green Roronoa Zoro', group: 'starter', available: true  },
+  { code: 'ST33',  name: 'Blue Kuzan', group: 'starter', available: true  },
+  { code: 'ST34',  name: 'Purple Charlotte Katakuri', group: 'starter', available: true  },
+  { code: 'ST35',  name: 'Red/Black Sabo', group: 'starter', available: true  },
+  { code: 'ST36',  name: 'Yellow Eustass"Captain"Kid', group: 'starter', available: true  },
+  { code: 'ST37',  name: 'The Desert Princess and the Pirates', group: 'starter', available: true  },
+  { code: 'ST38',  name: 'Baroque Works', group: 'starter', available: true  },
   // ── Extra Boosters ──
   { code: 'EB01',  name: 'Memorial Collection',         group: 'extra',   available: true  },
   { code: 'EB02',  name: 'Anime 25th Collection',       group: 'extra',   available: true  },
   { code: 'EB03',  name: 'ONE PIECE Heroines Edition',  group: 'extra',   available: true  },
   { code: 'EB04',  name: 'Egghead Crisis',             group: 'extra',   available: true  },
+  { code: 'EB05',  name: 'ONE PIECE Heroines Edition Vol.2', group: 'extra', available: true  },
+  // ── Promo Cards ──
+  { code: 'P',  name: 'Promotional Cards', group: 'promo', available: true  },
 ];
 
 const COLOR_BADGE = {
@@ -108,8 +121,8 @@ const sortSelect  = document.getElementById('sortSelect');
 const overlay     = document.getElementById('overlay');
 
 // ── Build set nav (accordion) ─────────────────────────────────────────────────
-const GROUP_LABELS = { booster: 'Booster Sets', starter: 'Starter Decks', extra: 'Extra Boosters' };
-const GROUP_ORDER  = ['booster', 'starter', 'extra'];
+const GROUP_LABELS = { booster: 'Booster Sets', starter: 'Starter Decks', extra: 'Extra Boosters', promo: 'Promo Cards' };
+const GROUP_ORDER  = ['booster', 'starter', 'extra', 'promo'];
 
 function buildSetNav() {
   const accordion = document.getElementById('setAccordion');

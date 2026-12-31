@@ -11,6 +11,7 @@ const ALL_SETS = [
   { code: 'OP11',  available: true }, { code: 'OP12',  available: true },
   { code: 'OP13',  available: true }, { code: 'OP14',  available: true },
   { code: 'OP15',  available: true }, { code: 'OP16',  available: true },
+  { code: 'OP17',  available: true }, { code: 'OP18',  available: true },
   { code: 'PRB01', available: true  },{ code: 'PRB02', available: true },
   { code: 'ST01',  available: true }, { code: 'ST02',  available: true },
   { code: 'ST03',  available: true }, { code: 'ST04',  available: true },
@@ -27,8 +28,13 @@ const ALL_SETS = [
   { code: 'ST25',  available: true }, { code: 'ST26',  available: true },
   { code: 'ST27',  available: true }, { code: 'ST28',  available: true },
   { code: 'ST29',  available: true }, { code: 'ST30',  available: true },
+  { code: 'ST31',  available: true }, { code: 'ST32',  available: true },
+  { code: 'ST33',  available: true }, { code: 'ST34',  available: true },
+  { code: 'ST35',  available: true }, { code: 'ST36',  available: true },
+  { code: 'ST37',  available: true }, { code: 'ST38',  available: true },
   { code: 'EB01',  available: true }, { code: 'EB02',  available: true },
   { code: 'EB03',  available: true }, { code: 'EB04',  available: true },
+  { code: 'EB05',  available: true }, { code: 'P',    available: true },
 ];
 
 const COLOR_BADGE = {

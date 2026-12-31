@@ -824,6 +824,40 @@ document.querySelectorAll('.pill[data-group]').forEach(pill => {
   });
 });
 
+// ── Clear buttons ─────────────────────────────────────────────────────────────
+// "Clear filters": resets color/type/rarity/block pills, subtype chips, search text
+// and the Any/All modes. Leaves the selected sets and sort order alone.
+const clearFiltersBtn = document.getElementById('clearFiltersBtn');
+if (clearFiltersBtn) {
+  clearFiltersBtn.addEventListener('click', () => {
+    [activeColors, activeTypes, activeRarities, activeBlocks, activeAffiliations].forEach(s => s.clear());
+    document.querySelectorAll('.pill[data-group]').forEach(p => {
+      p.classList.toggle('active', p.dataset.value === 'all');
+    });
+    searchTerm = '';
+    searchInput.value = '';
+    colorMode = 'any';
+    if (colorModeBtn) { colorModeBtn.textContent = 'Any'; colorModeBtn.classList.remove('active'); }
+    affiliationMode = 'any';
+    const affilBtn = document.getElementById('affilModeBtn');
+    if (affilBtn) { affilBtn.textContent = 'Any'; affilBtn.classList.remove('active'); }
+    const affilIn = document.getElementById('affilInput');
+    if (affilIn) affilIn.value = '';
+    renderAffilChips();
+    render();
+  });
+}
+
+// "Clear sets": deselects every set (the All Sets button only toggles all on/off).
+const setClearBtn = document.getElementById('setClearBtn');
+if (setClearBtn) {
+  setClearBtn.addEventListener('click', () => {
+    activeSets.clear();
+    buildSetNav();
+    loadActiveSets();
+  });
+}
+
 // ── Helpers ───────────────────────────────────────────────────────────────────
 function escHtml(str) {
   return String(str)
